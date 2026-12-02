@@ -58,13 +58,19 @@ Viet Herping started with **herping tours** (wildlife and nature trips for inter
 
 ---
 
+## 🔄 Cross-functional business process
+
+![Cross-functional business process](Cross-Functional%20Business%20Process.png)
+
+---
+
 ## 📁 What's inside
 
-| Folder / file | Content |
+| File | Content |
 |---|---|
-| `backlog/` | Product backlog (31 user stories) and requirement management sheet |
-| `sprints/sprint-1..3/` | User stories, sprint planning and test cases (with RTM and defect log) for each sprint |
-| `ui-screens/` | UI screenshots by sprint and feature |
-| `Cross-Functional_Business_Process.png` | Business process across sales, operations, marketing and finance |
+| `[ISD_2026] Project description.docx` | Project overview: client, business areas, goals, approach and team |
+| `[ISD_2026] Project Backlog chi tiết.xlsx` | Product backlog: 31 user stories with priority and sprint status |
+| `ISD_Requirement Management.xlsx` | Requirement management sheet |
+| `Cross-Functional Business Process.png` | Business process across sales, operations, marketing and finance |
 
 *Tools: Jira · Confluence · Figma · Excel · Google Workspace*
